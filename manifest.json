@@ -1,7 +1,7 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T21:14:57+08:00",
- "total": 36,
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T06:33:43+08:00",
+ "total": 35,
  "sources": {
   "The Economist": {
    "ok": true,
@@ -32,7 +32,7 @@
   },
   "Christian Science Monitor": {
    "ok": true,
-   "candidates": 22,
+   "candidates": 21,
    "channels": 3,
    "error": null,
    "url": "https://rss.csmonitor.com/feeds/world"
