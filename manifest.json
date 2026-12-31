@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T22:00:23+08:00",
- "total": 32,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:14:38+08:00",
+ "total": 31,
  "sources": {
   "The Economist": {
    "ok": true,
@@ -25,7 +25,7 @@
   },
   "The Atlantic": {
    "ok": true,
-   "candidates": 13,
+   "candidates": 12,
    "channels": 2,
    "error": null,
    "url": "https://www.theatlantic.com/feed/channel/ideas/"
