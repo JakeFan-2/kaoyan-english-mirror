@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T13:14:58+08:00",
- "total": 33,
+ "generated_at": "2027-01-02T21:12:36+08:00",
+ "total": 31,
  "sources": {
   "The Economist": {
    "ok": true,
@@ -25,14 +25,14 @@
   },
   "The Atlantic": {
    "ok": true,
-   "candidates": 14,
+   "candidates": 13,
    "channels": 2,
    "error": null,
    "url": "https://www.theatlantic.com/feed/channel/ideas/"
   },
   "Christian Science Monitor": {
    "ok": true,
-   "candidates": 19,
+   "candidates": 18,
    "channels": 3,
    "error": null,
    "url": "https://rss.csmonitor.com/feeds/world"
